@@ -4,7 +4,7 @@
 -------
 ### Contributor
 * Hyung-dong Kang (fire7009@naver.com)
-* Hyung-wook Lee (smlpooh18@gmail.com)
-* Hee-su Lee (hesue615@gmail.com)
+* Hyung-wook Lee  (smlpooh18@gmail.com)
+*   Hee-su Lee    (hesue615@gmail.com)
 ### Objective
 > By using Context - Awareness, Give Users New Navigation Service.
